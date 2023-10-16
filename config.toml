@@ -44,7 +44,7 @@ welcomeMessage = "Welcome to Calvert's Glen"
 coverColor = "red"
 
 [params.social]
-#weibo = "onevcat"
+facebook = "calvertsglenhoa"
 #github = "onevcat"
 #twitter = "onevcat"
 #gplus = "107108267983477358170"
