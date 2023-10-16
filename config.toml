@@ -22,6 +22,11 @@ paginatePath = "page"
 
 [menu]
  [[menu.main]]
+    name = "Documents"
+    identifier = "documents"
+    url = "/files/"
+    weight = 10
+ [[menu.main]]
     name = "Tags"
     identifier = "Tags"
     url = "/tags/"
