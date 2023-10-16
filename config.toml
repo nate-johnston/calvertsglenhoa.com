@@ -2,8 +2,8 @@
 title = "Calvert's Glen HOA"
 baseURL = "https://natejohnston.info/cghoa/"
 theme = "Vno-Hugo"
-#themesdir = "/sync/web/themes"
-themesdir = "/var/home/nate/git/hugo-themes"
+themesdir = "/sync/web/themes"
+#themesdir = "/var/home/nate/git/hugo-themes"
 
 # supported languages: en-us, zh-cn (lowercase language codes only)
 defaultContentLanguage = 'en-us'
