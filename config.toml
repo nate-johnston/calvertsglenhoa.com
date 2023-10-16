@@ -1,6 +1,7 @@
 # Basic
 title = "Calvert's Glen HOA"
-baseURL = "https://natejohnston.info/cghoa/"
+#baseURL = "https://natejohnston.info/cghoa/"
+baseURL = "http://10.100.0.76:4000/cghoa/"
 theme = "Vno-Hugo"
 themesdir = "/sync/web/themes"
 #themesdir = "/var/home/nate/git/hugo-themes"
