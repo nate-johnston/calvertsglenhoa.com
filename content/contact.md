@@ -27,21 +27,23 @@ you represent, the closing date, and the current owners.
 #### Board of Directors
 
 [Email the board](mailto:calvertsglenhoa@gmail.com)
-Nate Johnston, President
-Suzy Kass, Vice President
-Melanie Poncheri, Secretary
-Jason Monkelien, Treasurer
-Chris Hoffman, Outreach
+- Nate Johnston, President
+- Suzy Kass, Vice President
+- Melanie Poncheri, Secretary
+- Jason Monkelien, Treasurer
+- Chris Hoffman, Outreach
 
 #### Architectural Control Committee (ACC)
 
 [Email the ACC](mailto:calvertsglenacc@gmail.com)
-Heather Johnston
-Karen Rudat
-Mark Swanson
+- Heather Johnston
+- Karen Rudat
+- Mark Swanson
 
 #### Mailing Address
 
+```
 Calverts Glen HOA
 PO Box 650444
 Potomac Falls, VA 20165
+```
