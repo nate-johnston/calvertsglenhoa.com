@@ -27,6 +27,11 @@ paginatePath = "page"
     url = "/files/"
     weight = 10
  [[menu.main]]
+    name = "Contact Us"
+    identifier = "contact"
+    url = "/contact/"
+    weight = 15
+ [[menu.main]]
     name = "Tags"
     identifier = "Tags"
     url = "/tags/"
