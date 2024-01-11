@@ -50,11 +50,6 @@ coverColor = "red"
 
 [params.social]
 facebook = "calvertsglenhoa"
-#github = "onevcat"
-#twitter = "onevcat"
-#gplus = "107108267983477358170"
-#mail = "onev@onevcat.com"
-#linkedin = "example"
 
 # The blog button should not be removed.
 [params.blogButton]
