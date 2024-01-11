@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "New Look"
-date: 2023-10-16T12:18:24-04:00
+date: 2024-01-10T12:18:24-04:00
 math: false
 draft: false
 tags: 
