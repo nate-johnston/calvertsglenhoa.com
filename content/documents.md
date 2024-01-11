@@ -18,3 +18,8 @@ draft: false
 | [![Enforcement Icon](/images/enforcementpolicy.jpg)](/files/EnforcementPolicy2017.pdf) | [Enforcement Policy](/files/EnforcementPolicy2017.pdf) | The CGHOA policy defines uniform, fair and legally acceptable procedures for the enforcement of HOA covenants, policies and guidelines. |
 | [![Covenants Icon](/images/deedcovenants.jpg)](/files/DeedCovenants2017.pdf) | [Deed Covenants](/files/DeedCovenants2017.pdf) | Amended Declaration of Covenants, Conditions and Restrictions of Calvert’s Glen Homeowners Association |
 
+Are you a Realtor in need of HOA documents? Please email
+[calvertsglenhoa@gmail.com](mailto:calvertsglenhoa@gmail.com). Include the
+address of the property you represent, the closing date, and the current
+owners.
+

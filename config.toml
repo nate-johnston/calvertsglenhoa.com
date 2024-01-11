@@ -32,9 +32,9 @@ paginatePath = "page"
     url = "/contact/"
     weight = 15
  [[menu.main]]
-    name = "Tags"
-    identifier = "Tags"
-    url = "/tags/"
+    name = "Links"
+    identifier = "links"
+    url = "/links/"
     weight = 20
 [taxonomies]
     tag = "tags"
