@@ -44,12 +44,12 @@ author = "Calvert's Glen HOA"
 subtitle = "Home page for the Calvert's Glen Homeowners Association"
 description = ""
 welcomeMessage = "Calvert’s Glen is a subdivision of 84 single-family homes located in Potomac Falls (Sterling), Virginia.  The Calvert’s Glen Homeowners Association (CGHOA) is the governing body of the community."
+facebook = "calvertsglenhoa"
 
 # supported colors: blue, green, purple, red, orange or slate. If you need clear, leave it empty.
 coverColor = "red"
 
 [params.social]
-facebook = "calvertsglenhoa"
 
 # The blog button should not be removed.
 [params.blogButton]
