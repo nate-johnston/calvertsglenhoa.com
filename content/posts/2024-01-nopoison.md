@@ -12,6 +12,7 @@ Recently there was an incident in our community where chunks of rat poison were
 placed into the back yard of a home with dogs and a small child.  Whoever did
 this displayed a flagrant disregard for safety and should be ashamed of
 themselves.
+<--more-->
 
 This seems a good time to remind everyone that actions on your property can have
 far reaching consequences for others.  It is our duty to ensure that our actions

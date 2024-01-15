@@ -2,6 +2,7 @@
 layout: post
 title: "Annual Homeowners Meeting -- Saturday, Sept 9th, 2-3 PM"
 date: 2023-08-09T12:18:24-04:00
+description: CGHOA's annual homeowners meeting and ice cream social will be held Saturday, September 9, 2023 from 2:00 to 3:00 on the end of Copper Court
 math: false
 draft: false
 tags: 

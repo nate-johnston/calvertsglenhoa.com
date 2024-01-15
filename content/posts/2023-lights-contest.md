@@ -13,6 +13,8 @@ Contest. It was amazing to see so much of the neighborhood decorated in such
 beautiful ways. I am proud of all the thought and effort put in to creating a
 festive atmosphere for our community. 
 
+<--more-->
+
 Here are the winners and honorable mentions:
 
 - Winner of the “Make Kids Smile” category: 272 Terrie
