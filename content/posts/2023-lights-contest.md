@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "2023 "
+title: "2023 Holiday Light Contest Winners"
 date: 2023-12-23T17:58:24-04:00
 math: false
 draft: false
