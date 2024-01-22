@@ -11,7 +11,7 @@ tags:
 Last September, longtime resident Connie Jenkins generously took time to write a
 history of the HOA's front lot, which also touches on many other parts of our
 HOA's history.  The history is available [here on Google
-Docs](https://drive.google.com/drive/u/0/folders/1XsGheibLYJrTbeZuwJ2Pxd_afdOPenyS).
+Docs](https://docs.google.com/document/d/1vzP4915-XDl_6GOTSPbDvQm0FdQ6c4ROCU3oCDwICFc/edit?usp=sharing).
 
 Here is the introductory paragraph:
 
