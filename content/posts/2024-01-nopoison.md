@@ -3,7 +3,7 @@ layout: post
 title: "Safety Announcement"
 date: 2024-01-14T01:10:24-04:00
 math: false
-draft: true
+draft: false
 summary: "Make sure to handle hazardous substances with the greatest of care!"
 tags: 
 - community
