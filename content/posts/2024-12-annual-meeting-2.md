@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "2024 Annual Meeting Continuation"
-date: 2024-11-29T17:58:24-04:00
+date: 2024-11-28T17:58:24-04:00
 summary: "2024 CGHOA Annual Meeting Continuation"
 math: false
 draft: false
