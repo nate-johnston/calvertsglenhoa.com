@@ -16,6 +16,9 @@ Zoom meeting: [https://meet.google.com/ojp-uyrc-haj](https://meet.google.com/ojp
 
 In addition, a link to the zoom meeting will be posted on Facebook closer to the meeting date.
 
+The packet of materials for the meeting is here:
+[https://calvertsglenhoa.com/files/2024-CGHOA-annual-meeting-packet-2.pdf](https://calvertsglenhoa.com/files/2024-CGHOA-annual-meeting-packet-2.pdf)
+
 #### HOA Zoom Meeting Etiquette
 
 The following standard online meeting etiquette will be implemented during the meeting:
