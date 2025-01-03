@@ -26,16 +26,15 @@ you represent, the closing date, and the current owners.
 ## Board of Directors
 
 [Email the board](mailto:calvertsglenhoa@gmail.com)
-- Nate Johnston, President
-- Suzy Kass, Vice President
-- Melanie Poncheri, Secretary
-- Jason Monkelien, Treasurer
-- Chris Hoffman, Outreach
+- David Beckwith
+- Dr. John Hawley
+- Mary Hawley
+- Jason Monkelien
 
 ## Architectural Control Committee (ACC)
 
 [Email the ACC](mailto:calvertsglenacc@gmail.com)
-- Heather Johnston
+- Richard Akel
 - Karen Rudat
 - Mark Swanson
 
